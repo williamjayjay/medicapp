@@ -1,0 +1,114 @@
+{
+    "medico": {
+        "id": "1",
+        "nome": "Dr. João Silva",
+        "crm": "12345-SP",
+        "especialidade": "Cardiologia",
+        "totalProduzido": 125000.00,
+        "totalRepassado": 98500.00
+    },
+    "producoes": [
+        {
+            "id": "1",
+            "medicoId": "1",
+            "hospital": "Hospital São Lucas",
+            "procedimento": "Consulta Cardiológica",
+            "valor": 500.00,
+            "data": "2026-02-01T10:00:00",
+            "paciente": "Maria Santos",
+            "status": "confirmada"
+        },
+        {
+            "id": "2",
+            "medicoId": "1",
+            "hospital": "Hospital Santa Casa",
+            "procedimento": "Eletrocardiograma",
+            "valor": 350.00,
+            "data": "2026-02-01T14:30:00",
+            "paciente": "José Oliveira",
+            "status": "confirmada"
+        },
+        {
+            "id": "3",
+            "medicoId": "1",
+            "hospital": "Hospital São Lucas",
+            "procedimento": "Ecocardiograma",
+            "valor": 800.00,
+            "data": "2026-02-02T09:00:00",
+            "paciente": "Ana Costa",
+            "status": "confirmada"
+        },
+        {
+            "id": "4",
+            "medicoId": "1",
+            "hospital": "Clínica Vida",
+            "procedimento": "Teste Ergométrico",
+            "valor": 450.00,
+            "data": "2026-02-02T11:00:00",
+            "paciente": "Pedro Lima",
+            "status": "pendente"
+        },
+        {
+            "id": "5",
+            "medicoId": "1",
+            "hospital": "Hospital Santa Casa",
+            "procedimento": "Holter 24h",
+            "valor": 600.00,
+            "data": "2026-01-30T08:00:00",
+            "paciente": "Carla Souza",
+            "status": "confirmada"
+        }
+    ],
+    "repasses": [
+        {
+            "id": "1",
+            "medicoId": "1",
+            "hospital": "Hospital São Lucas",
+            "valor": 25000.00,
+            "data": "2026-01-15",
+            "periodo": "Dezembro 2025",
+            "status": "pago",
+            "numeroProcedimentos": 45
+        },
+        {
+            "id": "2",
+            "medicoId": "1",
+            "hospital": "Hospital Santa Casa",
+            "valor": 18500.00,
+            "data": "2026-01-20",
+            "periodo": "Dezembro 2025",
+            "status": "pago",
+            "numeroProcedimentos": 32
+        },
+        {
+            "id": "3",
+            "medicoId": "1",
+            "hospital": "Clínica Vida",
+            "valor": 12000.00,
+            "data": "2026-01-25",
+            "periodo": "Dezembro 2025",
+            "status": "pago",
+            "numeroProcedimentos": 28
+        },
+        {
+            "id": "4",
+            "medicoId": "1",
+            "hospital": "Hospital São Lucas",
+            "valor": 22000.00,
+            "data": "2026-02-10",
+            "periodo": "Janeiro 2026",
+            "status": "pendente",
+            "numeroProcedimentos": 38
+        },
+        {
+            "id": "5",
+            "medicoId": "1",
+            "hospital": "Hospital Santa Casa",
+            "valor": 21000.00,
+            "data": "2026-02-15",
+            "periodo": "Janeiro 2026",
+            "status": "processando",
+            "numeroProcedimentos": 35
+        }
+    ]
+}
