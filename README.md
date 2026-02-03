@@ -65,10 +65,9 @@ src/
 │   ├── services/             # Business logic layer (financeiroService)
 │   ├── stores/               # State management (Zustand + MMKV)
 │   └── utils/                # Formatters and helpers
-├── presentation/
-│   ├── navigation/           # Navigation configuration
-│   └── screens/              # UI screens (Dashboard, Producoes, Repasses)
-└── docs/                     # Complete documentation
+└── presentation/
+    ├── navigation/           # Navigation configuration
+    └── screens/              # UI screens (Dashboard, Producoes, Repasses)
 ```
 
 ### Key Features:
@@ -283,15 +282,6 @@ The `db.json` file includes sample data:
 - [ ] Dark mode support
 - [ ] Unit and E2E tests
 - [ ] Web version
-
-## 📚 Documentation
-
-Complete documentation available in the `/docs` folder:
-
-- **README.md** - Overview and features
-- **INSTALLATION.md** - Step-by-step installation guide
-- **ARCHITECTURE.md** - Detailed architecture documentation
-- **RESUMO_EXECUTIVO.md** - Executive summary (Portuguese)
 
 ## 📄 License
 
